@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Mintt - Menu Metadata Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Alpine.js CDN -->
+    <script src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+    
+    <style>
+        :root {
+            --bg-base: #0b0f19;
+            --bg-surface: #131a2b;
+            --bg-surface-hover: #1c263e;
+            --border-color: #222f4d;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --primary: #6366f1;
+            --primary-glow: rgba(99, 102, 241, 0.4);
+            --accent: #8b5cf6;
+            --accent-glow: rgba(139, 92, 246, 0.4);
+            --success: #10b981;
+            --error: #ef4444;
+            --warning: #f59e0b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-primary);
+            font-family: 'Outfit', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphic Navbar */
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(11, 15, 25, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-color);
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo-icon {
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 700;
+        }
+
+        h1 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            color: white;
+            border: none;
+            padding: 0.65rem 1.25rem;
+            border-radius: 8px;
+            font-family: inherit;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 4px 14px var(--primary-glow);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px var(--primary-glow);
+            filter: brightness(1.1);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn:disabled {
+            background: #2e3545;
+            cursor: not-allowed;
+            box-shadow: none;
+            transform: none;
+        }
+
+        .btn-danger {
+            background: transparent;
+            border: 1px solid rgba(239, 68, 68, 0.4);
+            color: var(--error);
+            box-shadow: none;
+            padding: 0.4rem 0.75rem;
+            font-size: 0.85rem;
+        }
+
+        .btn-danger:hover {
+            background: rgba(239, 68, 68, 0.1);
+            box-shadow: 0 4px 12px rgba(239, 68, 68, 0.15);
+            border-color: var(--error);
+            color: var(--error);
+        }
+
+        .btn-secondary {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            box-shadow: none;
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-surface-hover);
+            box-shadow: none;
+            border-color: var(--text-secondary);
+        }
+
+        /* Main Layout */
+        main {
+            flex: 1;
+            padding: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 2rem;
+        }
+
+        @media (max-width: 1024px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+            display: flex;
+            flex-direction: column;
+            gap: 1.25rem;
+        }
+
+        .card-title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.75rem;
+        }
+
+        /* Forms and Inputs */
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        label {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .input {
+            background-color: var(--bg-base);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            padding: 0.65rem 0.85rem;
+            border-radius: 8px;
+            font-family: inherit;
+            outline: none;
+            transition: border-color 0.2s ease;
+        }
+
+        .input:focus {
+            border-color: var(--primary);
+        }
+
+        /* Table & Lists */
+        .property-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            max-height: 400px;
+            overflow-y: auto;
+            padding-right: 0.25rem;
+        }
+
+        .property-item {
+            background-color: var(--bg-base);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.2s ease;
+        }
+
+        .property-item:hover {
+            border-color: var(--primary-glow);
+        }
+
+        .property-info {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+
+        .property-name {
+            font-weight: 600;
+            font-size: 0.95rem;
+            font-family: monospace;
+            color: var(--accent);
+        }
+
+        .property-desc {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        /* Menu Section */
+        .menu-header-bar {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .search-input {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .menu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            max-height: 70vh;
+            overflow-y: auto;
+            padding-right: 0.25rem;
+        }
+
+        .menu-item-row {
+            background-color: var(--bg-base);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 1rem;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .menu-item-row:hover {
+            border-color: var(--primary);
+            background-color: var(--bg-surface-hover);
+        }
+
+        .menu-item-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .menu-item-desc-block {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .menu-item-name {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+
+        .menu-item-category {
+            font-size: 0.75rem;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            font-weight: 600;
+        }
+
+        .menu-item-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-top: 0.25rem;
+        }
+
+        .menu-item-price {
+            font-weight: 600;
+            color: var(--success);
+            font-size: 1rem;
+        }
+
+        /* Expanded Edit Block */
+        .edit-block {
+            margin-top: 1rem;
+            border-top: 1px solid var(--border-color);
+            padding-top: 1rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .tags-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 0.75rem;
+        }
+
+        .tag-toggle-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 0.5rem 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            user-select: none;
+            transition: all 0.2s ease;
+        }
+
+        .tag-toggle-card:hover {
+            border-color: var(--text-secondary);
+        }
+
+        .tag-toggle-card.active {
+            border-color: var(--primary);
+            background-color: rgba(99, 102, 241, 0.1);
+        }
+
+        .checkbox-custom {
+            width: 16px;
+            height: 16px;
+            border-radius: 4px;
+            border: 1.5px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.65rem;
+            color: white;
+            transition: all 0.2s ease;
+        }
+
+        .tag-toggle-card.active .checkbox-custom {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+
+        .checkbox-custom::after {
+            content: '✓';
+            opacity: 0;
+            transition: opacity 0.2s ease;
+        }
+
+        .tag-toggle-card.active .checkbox-custom::after {
+            opacity: 1;
+        }
+
+        .tag-label {
+            font-size: 0.85rem;
+            font-family: monospace;
+            font-weight: 500;
+        }
+
+        .edit-actions {
+            display: flex;
+            justify-content: flex-end;
+            gap: 0.75rem;
+        }
+
+        /* Notifications */
+        .toast-container {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            pointer-events: none;
+        }
+
+        .toast {
+            pointer-events: auto;
+            background-color: var(--bg-surface);
+            border-left: 4px solid var(--primary);
+            color: var(--text-primary);
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            min-width: 300px;
+            animation: slideIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .toast.success {
+            border-color: var(--success);
+        }
+
+        .toast.error {
+            border-color: var(--error);
+        }
+
+        .toast-close {
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        /* Animations */
+        @keyframes slideIn {
+            from {
+                transform: translateX(100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            width: 18px;
+            height: 18px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            border-top-color: white;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* Scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-base);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 3px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--text-secondary);
+        }
+    </style>
+</head>
+<body x-data="menuManager()">
+
+    <header>
+        <div class="logo-container">
+            <span class="logo-icon">🍲</span>
+            <h1>The Mintt Menu Admin</h1>
+        </div>
+        <button class="btn" :disabled="enriching" @click="triggerEnrichment()">
+            <template x-if="enriching">
+                <div class="spinner"></div>
+            </template>
+            <template x-if="!enriching">
+                <span>🤖</span>
+            </template>
+            <span x-text="enriching ? 'Categorizing via LLM...' : 'Run AI Auto-Categorizer'"></span>
+        </button>
+    </header>
+
+    <main>
+        <!-- Left Column: Metadata management -->
+        <section class="card">
+            <div class="card-title">
+                <span>🔍 Search Meta Tags</span>
+            </div>
+            
+            <!-- Add Tag Form -->
+            <form @submit.prevent="addMetadataTag()" class="form-group" style="margin-bottom: 0.5rem;">
+                <label for="new-prop">New Flag Name (snake_case)</label>
+                <input id="new-prop" type="text" class="input" placeholder="e.g. is_gluten_free" x-model="newProperty" required>
+                
+                <label for="new-desc" style="margin-top: 0.5rem;">Filter Description</label>
+                <input id="new-desc" type="text" class="input" placeholder="e.g. Filter for gluten-free options" x-model="newDescription" required>
+                
+                <button type="submit" class="btn" style="margin-top: 0.5rem; justify-content: center;">
+                    + Add Search Tag
+                </button>
+            </form>
+
+            <div class="card-title" style="border: none; margin-top: 0.5rem; padding-bottom: 0;">
+                <span>Active Search Tags</span>
+            </div>
+            <!-- Tags list -->
+            <div class="property-list">
+                <template x-for="(desc, name) in metadataDefs" :key="name">
+                    <div class="property-item">
+                        <div class="property-info">
+                            <span class="property-name" x-text="name"></span>
+                            <span class="property-desc" x-text="desc"></span>
+                        </div>
+                        <button class="btn btn-danger" @click="deleteMetadataTag(name)">Delete</button>
+                    </div>
+                </template>
+            </div>
+        </section>
+
+        <!-- Right Column: Menu Items manager -->
+        <section class="card">
+            <div class="card-title">
+                <span>🍽️ Restaurant Menu Items</span>
+                <span class="property-desc" x-text="`${filteredItems.length} items loaded`"></span>
+            </div>
+
+            <!-- Filters -->
+            <div class="menu-header-bar">
+                <input type="text" class="input search-input" placeholder="Search by name, description, or tag..." x-model="searchQuery">
+                <select class="input" x-model="selectedCategory">
+                    <option value="">All Categories</option>
+                    <template x-for="cat in categories" :key="cat">
+                        <option :value="cat" x-text="cat"></option>
+                    </template>
+                </select>
+            </div>
+
+            <!-- Menu List -->
+            <div class="menu-list">
+                <template x-for="item in filteredItems" :key="item.rowKey">
+                    <div class="menu-item-row" @click="toggleExpand(item.rowKey)">
+                        <div class="menu-item-summary">
+                            <div class="menu-item-desc-block">
+                                <span class="menu-item-category" x-text="item.category"></span>
+                                <span class="menu-item-name" x-text="item.name"></span>
+                                <span class="menu-item-desc" x-text="item.description"></span>
+                            </div>
+                            <span class="menu-item-price" x-text="item.price"></span>
+                        </div>
+
+                        <!-- Expandable flags editor -->
+                        <div class="edit-block" x-show="expandedItemRowKey === item.rowKey" x-collapse @click.stop>
+                            <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-secondary);">Manual Override Metadata Tags:</span>
+                            <div class="tags-grid">
+                                <template x-for="(desc, name) in metadataDefs" :key="name">
+                                    <div class="tag-toggle-card" :class="{'active': item.metadata[name]}" @click="toggleItemTag(item, name)">
+                                        <div class="checkbox-custom"></div>
+                                        <span class="tag-label" x-text="name"></span>
+                                    </div>
+                                </template>
+                            </div>
+                            <div class="edit-actions">
+                                <button class="btn btn-secondary" @click="expandedItemRowKey = null">Cancel</button>
+                                <button class="btn" @click="saveItemMetadata(item)">Save Changes</button>
+                            </div>
+                        </div>
+                    </div>
+                </template>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container">
+        <template x-for="toast in toasts" :key="toast.id">
+            <div class="toast" :class="toast.type">
+                <span x-text="toast.message"></span>
+                <button class="toast-close" @click="removeToast(toast.id)">×</button>
+            </div>
+        </template>
+    </div>
+
+    <script>
+        function menuManager() {
+            return {
+                items: [],
+                metadataDefs: {},
+                categories: [],
+                searchQuery: '',
+                selectedCategory: '',
+                newProperty: '',
+                newDescription: '',
+                expandedItemRowKey: null,
+                enriching: false,
+                toasts: [],
+
+                init() {
+                    this.loadMetadata();
+                    this.loadMenu();
+                },
+
+                async loadMetadata() {
+                    try {
+                        const res = await fetch('/api/menu/metadata');
+                        this.metadataDefs = await res.json();
+                    } catch (err) {
+                        this.showToast('Failed to load metadata definitions.', 'error');
+                    }
+                },
+
+                async loadMenu() {
+                    try {
+                        const res = await fetch('/api/menu');
+                        const rawItems = await res.json();
+                        
+                        // Parse MetadataJson strings into JS objects
+                        this.items = rawItems.map(item => {
+                            let metadata = {};
+                            try {
+                                if (item.metadataJson) {
+                                    metadata = JSON.parse(item.metadataJson);
+                                }
+                            } catch (e) {
+                                console.error('Failed to parse metadata JSON for item', item.name, e);
+                            }
+                            return { ...item, metadata };
+                        });
+
+                        // Extract unique categories for filter select dropdown
+                        this.categories = [...new Set(this.items.map(i => i.category))].sort();
+                    } catch (err) {
+                        this.showToast('Failed to load menu items.', 'error');
+                    }
+                },
+
+                get filteredItems() {
+                    return this.items.filter(item => {
+                        // Category filter
+                        if (this.selectedCategory && item.category !== this.selectedCategory) {
+                            return false;
+                        }
+
+                        // Search query text match
+                        if (this.searchQuery) {
+                            const query = this.searchQuery.toLowerCase();
+                            
+                            // Check name, category, description
+                            const textMatch = item.name.toLowerCase().includes(query) || 
+                                              item.category.toLowerCase().includes(query) || 
+                                              (item.description && item.description.toLowerCase().includes(query));
+                            
+                            if (textMatch) return true;
+
+                            // Check active boolean tag names (e.g. searching "is_veg" lists veg items)
+                            for (const name in this.metadataDefs) {
+                                if (name.includes(query) && item.metadata[name] === true) {
+                                    return true;
+                                }
+                            }
+                            return false;
+                        }
+
+                        return true;
+                    });
+                },
+
+                toggleExpand(rowKey) {
+                    if (this.expandedItemRowKey === rowKey) {
+                        this.expandedItemRowKey = null;
+                    } else {
+                        this.expandedItemRowKey = rowKey;
+                    }
+                },
+
+                toggleItemTag(item, tagName) {
+                    if (item.metadata[tagName] === undefined) {
+                        item.metadata[tagName] = false;
+                    }
+                    item.metadata[tagName] = !item.metadata[tagName];
+                },
+
+                async saveItemMetadata(item) {
+                    try {
+                        const res = await fetch('/api/menu/item', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({
+                                rowKey: item.rowKey,
+                                metadata: item.metadata
+                            })
+                        });
+
+                        if (res.ok) {
+                            this.showToast(`Updated '${item.name}' metadata.`, 'success');
+                            this.expandedItemRowKey = null;
+                        } else {
+                            throw new Error();
+                        }
+                    } catch (err) {
+                        this.showToast(`Failed to update '${item.name}' metadata.`, 'error');
+                    }
+                },
+
+                async addMetadataTag() {
+                    const cleanName = this.newProperty.trim().toLowerCase().replace(/\s+/g, '_');
+                    
+                    if (!cleanName.startsWith('is_')) {
+                        this.showToast('Flags must begin with "is_" prefix (e.g. is_spicy).', 'error');
+                        return;
+                    }
+
+                    try {
+                        const res = await fetch('/api/menu/metadata', {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({
+                                property: cleanName,
+                                description: this.newDescription.trim()
+                            })
+                        });
+
+                        if (res.ok) {
+                            this.showToast(`Search tag '${cleanName}' added.`, 'success');
+                            this.newProperty = '';
+                            this.newDescription = '';
+                            await this.loadMetadata();
+                            await this.loadMenu(); // reload to get new properties mapped
+                        } else {
+                            throw new Error();
+                        }
+                    } catch (err) {
+                        this.showToast('Failed to add metadata tag.', 'error');
+                    }
+                },
+
+                async deleteMetadataTag(name) {
+                    if (!confirm(`Are you sure you want to delete search tag '${name}'? This deletes the property from metadata definitions.`)) {
+                        return;
+                    }
+
+                    try {
+                        const res = await fetch(`/api/menu/metadata/${name}`, {
+                            method: 'DELETE'
+                        });
+
+                        if (res.ok) {
+                            this.showToast(`Search tag '${name}' deleted.`, 'success');
+                            await this.loadMetadata();
+                            await this.loadMenu();
+                        } else {
+                            throw new Error();
+                        }
+                    } catch (err) {
+                        this.showToast(`Failed to delete tag '${name}'.`, 'error');
+                    }
+                },
+
+                async triggerEnrichment() {
+                    if (!confirm('Are you sure you want to run the AI Auto-Categorizer? This will query OpenAI to automatically update all menu items with the active search tags. Manual edits may be overwritten.')) {
+                        return;
+                    }
+
+                    this.enriching = true;
+                    this.showToast('AI menu categorization started. Please wait...', 'success');
+
+                    try {
+                        const res = await fetch('/api/menu/enrich', {
+                            method: 'POST'
+                        });
+
+                        if (res.ok) {
+                            this.showToast('AI auto-categorization finished successfully.', 'success');
+                            await this.loadMenu();
+                        } else {
+                            throw new Error();
+                        }
+                    } catch (err) {
+                        this.showToast('Failed to run AI menu enrichment.', 'error');
+                    } finally {
+                        this.enriching = false;
+                    }
+                },
+
+                showToast(message, type = 'success') {
+                    const id = Date.now();
+                    this.toasts.push({ id, message, type });
+                    setTimeout(() => this.removeToast(id), 5000);
+                },
+
+                removeToast(id) {
+                    this.toasts = this.toasts.filter(t => t.id !== id);
+                }
+            }
+        }
+    </script>
+</body>
+</html>

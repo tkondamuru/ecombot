@@ -1,0 +1,533 @@
+{
+    "Customer": {
+        "ShipToNo": 87973,
+        "UserId": "L943260",
+        "CustomerName": "VISION AUTO GLASS",
+        "Address1": null,
+        "Address2": "2756 SWEETWATER JUNO RD",
+        "City": "DAWSONVILLE",
+        "State": "GA",
+        "ZipCode": "30534    ",
+        "WebUserTypeCD": "null",
+        "DeadBeatIndicator": "N",
+        "OrderPoPrefixText": "null",
+        "OrderPoIndicator": "N",
+        "ItemPoIndicator": "N",
+        "CustomerDeliveryMethod": 1,
+        "ARNumber": 20007952,
+        "QuotesPinInd": "Y",
+        "PinNo": "1234",
+        "OrderPinInd": "Y",
+        "OrderPinNo": "1234",
+        "QuotesInd": "Y",
+        "NAGSPriceInd": "Y",
+        "PhoneNumber": "678-794-6936",
+        "StoreNumber": "null",
+        "DealerCode": "null",
+        "MarketManagerName": "JEREMY  SMITH",
+        "MarketManagerPhoneNumber": "704-574-8824",
+        "SalesRepName": "JAY  PARKS",
+        "SalesRepPhoneNumber": "770-368-8207",
+        "CreditManagerName": "NATHAN  MAHAVEN",
+        "CreditManagaerPhoneNumber": "800-250-5073",
+        "HlfCd": "L",
+        "SplProcCd": "null",
+        "CustomerComment": null,
+        "CodInd": "N",
+        "ExportInd": "N",
+        "OrderPoValidation": {
+            "CaseTypeCode": 0,
+            "CareTypeCode": 0,
+            "MinLength": 0,
+            "MaxLength": 0,
+            "PoPatternText": null,
+            "ErrorMessageText": null
+        },
+        "ItemPoValidation": {
+            "CaseTypeCode": 0,
+            "CareTypeCode": 0,
+            "MinLength": 0,
+            "MaxLength": 0,
+            "PoPatternText": null,
+            "ErrorMessageText": null
+        }
+    },
+    "Delivery": {
+        "defaults": {
+            "delivery_method": 1,
+            "loc_no": 414,
+            "route_id": 114017,
+            "date": "05/08/2026",
+            "timeonly": "",
+            "address1": null,
+            "address2": "2756 SWEETWATER JUNO RD",
+            "city": "DAWSONVILLE",
+            "state": "GA",
+            "zip": "30534    "
+        },
+        "servbranches": [
+            {
+                "loc_no": 414,
+                "loc_nm": "NORCROSS-AGD GA",
+                "primary": "1",
+                "truck": "Y",
+                "willcall": "Y",
+                "buyout": "N",
+                "cc": "N",
+                "drop_shipment": true,
+                "non_scheduled_delivery": true,
+                "LineItemRePriceIndicator": "Y",
+                "FreightInd": "Y",
+                "delvmethods": [
+                    {
+                        "Item1": 1,
+                        "Item2": "PGW Truck"
+                    },
+                    {
+                        "Item1": 2,
+                        "Item2": "Will Call"
+                    }
+                ]
+            },
+            {
+                "loc_no": 767,
+                "loc_nm": "BIRMINGHAM AL",
+                "primary": "2",
+                "truck": "Y",
+                "willcall": "Y",
+                "buyout": "Y",
+                "cc": "Y",
+                "drop_shipment": true,
+                "non_scheduled_delivery": true,
+                "LineItemRePriceIndicator": "Y",
+                "FreightInd": "Y",
+                "delvmethods": [
+                    {
+                        "Item1": 1,
+                        "Item2": "PGW Truck"
+                    },
+                    {
+                        "Item1": 2,
+                        "Item2": "Will Call"
+                    },
+                    {
+                        "Item1": 3,
+                        "Item2": "Common Carrier"
+                    }
+                ]
+            }
+        ],
+        "routes": [
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/08/2026",
+                "route_datetime": "05/08/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/08/2026",
+                "route_datetime": "05/08/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/11/2026",
+                "route_datetime": "05/11/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/11/2026",
+                "route_datetime": "05/11/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/12/2026",
+                "route_datetime": "05/12/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/12/2026",
+                "route_datetime": "05/12/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/13/2026",
+                "route_datetime": "05/13/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/13/2026",
+                "route_datetime": "05/13/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/14/2026",
+                "route_datetime": "05/14/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/14/2026",
+                "route_datetime": "05/14/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/15/2026",
+                "route_datetime": "05/15/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/15/2026",
+                "route_datetime": "05/15/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/18/2026",
+                "route_datetime": "05/18/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/18/2026",
+                "route_datetime": "05/18/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/19/2026",
+                "route_datetime": "05/19/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/19/2026",
+                "route_datetime": "05/19/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/20/2026",
+                "route_datetime": "05/20/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/20/2026",
+                "route_datetime": "05/20/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/21/2026",
+                "route_datetime": "05/21/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/21/2026",
+                "route_datetime": "05/21/2026 17:30"
+            },
+            {
+                "route_id": 114017,
+                "route_name": "08:45 - 0930 WEST",
+                "branch": "414",
+                "date": "05/22/2026",
+                "route_datetime": "05/22/2026 08:45"
+            },
+            {
+                "route_id": 114015,
+                "route_name": "17:30 - 1700 WEST NIGHT",
+                "branch": "414",
+                "date": "05/22/2026",
+                "route_datetime": "05/22/2026 17:30"
+            }
+        ],
+        "willcalldates": {
+            "414": [
+                {
+                    "branch": 414,
+                    "start_time": "17:20",
+                    "end_time": "17:20",
+                    "date": "05/08/2026",
+                    "time_slots": [
+                        "17:20"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/09/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/11/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "18:00",
+                    "date": "05/12/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00",
+                        "18:00"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/13/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/14/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 414,
+                    "start_time": "08:00",
+                    "end_time": "17:20",
+                    "date": "05/15/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00",
+                        "17:20"
+                    ]
+                }
+            ],
+            "767": [
+                {
+                    "branch": 767,
+                    "start_time": "17:00",
+                    "end_time": "17:00",
+                    "date": "05/08/2026",
+                    "time_slots": [
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/11/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/12/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/13/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/14/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/15/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                },
+                {
+                    "branch": 767,
+                    "start_time": "08:00",
+                    "end_time": "17:00",
+                    "date": "05/18/2026",
+                    "time_slots": [
+                        "08:00",
+                        "09:00",
+                        "10:00",
+                        "11:00",
+                        "12:00",
+                        "13:00",
+                        "14:00",
+                        "15:00",
+                        "16:00",
+                        "17:00"
+                    ]
+                }
+            ]
+        },
+        "delvmethods": [
+            {
+                "Item1": 1,
+                "Item2": "PGW Truck"
+            },
+            {
+                "Item1": 2,
+                "Item2": "Will Call"
+            },
+            {
+                "Item1": 3,
+                "Item2": "Common Carrier"
+            }
+        ]
+    }
+}

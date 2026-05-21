@@ -1,0 +1,230 @@
+[
+  {
+    "Category": "Vegetarian Starters",
+    "Items": [
+      { "Name": "Samosa", "Price": "$6.99", "Description": "Seasoned potatoes wrapped in light pastry." },
+      { "Name": "Vegetable Manchurian", "Price": "$8.99", "Description": "Deep fried mixed vegetable dumplings cooked in a fiery Manchurian sauce with a hint of cilantro." },
+      { "Name": "Baby Corn Manchurian", "Price": "$8.99", "Description": "Deep fried mixed vegetable dumplings cooked in a fiery Manchurian sauce with a hint of cilantro." },
+      { "Name": "Cut Mirchi", "Price": "$6.99", "Description": "Bite size stuffed green chili peppers dippedin chickpea batter and deep fried" },
+      { "Name": "Gobi 555", "Price": "$8.99", "Description": "" },
+      { "Name": "Gobi Manchurian", "Price": "$8.99", "Description": "Deep-fried battered cauliflower cooked in a fiery Manchurian sauce" },
+      { "Name": "Masala Peanuts", "Price": "$5.99", "Description": "Roasted peanuts with onions, tomatoes and Indian spicy masala" },
+      { "Name": "Paneer 65", "Price": "$8.99", "Description": "Crisp fried paneer chunks sautéed and seasoned in special spiced masala" },
+      { "Name": "Samosa Chat", "Price": "$7.99", "Description": "A samosa with chana masala, sweet and mint chutney and yogurt sauce" },
+      { "Name": "Veg Platter", "Price": "$10.99", "Description": "" },
+      { "Name": "Vegetable Pakora", "Price": "$7.99", "Description": "Delicately spiced vegetables dipped in chickpea batter and deep fried" },
+      { "Name": "Chili Paneer", "Price": "$8.99", "Description": "Deep fried battered Indian cheese cubes tossed with green chili" }
+    ]
+  },
+  {
+    "Category": "Non-Veg Starters",
+    "Items": [
+      { "Name": "Chicken Tikka Salad", "Price": "$7.59", "Description": "Chicken Tikka Slices, Spinach, iceberg, tomatoes, onions, bell peppers, dressing." },
+      { "Name": "Amritsari Fish", "Price": "$10.99", "Description": "Deep-fried boneless sh let tossed with special spices and mild herbs" },
+      { "Name": "Chicken 555", "Price": "$9.99", "Description": "Deep-fried boneless chicken sautéed in spicy sauce and garnished with cashew nuts, curry leaves and red chili sauce" },
+      { "Name": "Chinese Wings", "Price": "$8.99", "Description": "" },
+      { "Name": "Desi Chicken Wings (Very Hot)", "Price": "$10.99", "Description": "Herb-marinated, lean chicken wings cooked in a tandoor clay oven" },
+      { "Name": "Mintt Chicken", "Price": "$9.99", "Description": "Deep-fried boneless chicken cooked withMintt’s secret sauce" },
+      { "Name": "Chili Chicken", "Price": "$9.99", "Description": "Deep fried boneless chicken tossed with onions, green pepper, ginger, garlic and garnished." },
+      { "Name": "Chicken 65", "Price": "$9.99", "Description": "Deep fried boneless chicken in spicy ginger, garlic, red chili and ground black pepper marinade." }
+    ]
+  },
+  {
+    "Category": "Soups & Salads",
+    "Items": [
+      { "Name": "Sweet Corn Veg Soup", "Price": "$4.99", "Description": "Delicious, creamy corn soup with chicken." },
+      { "Name": "Mulligatawny Soup", "Price": "$4.99", "Description": "" },
+      { "Name": "Sweet Corn Chicken Soup", "Price": "$4.99", "Description": "" },
+      { "Name": "Raita", "Price": "$1.99", "Description": "" },
+      { "Name": "Mintt Special Green Salad", "Price": "$6.99", "Description": "" },
+      { "Name": "Hot & Sour Veg Soup", "Price": "$4.99", "Description": "" },
+      { "Name": "Hot & Sour Chicken Soup", "Price": "$4.99", "Description": "" }
+    ]
+  },
+  {
+    "Category": "Tandoori Sizzlers",
+    "Items": [
+      { "Name": "Tandoori Chicken", "Price": "$10.99", "Description": "Tandoori Chicken" },
+      { "Name": "Achari Chicken", "Price": "$11.99", "Description": "" }
+    ]
+  },
+  {
+    "Category": "South Indian Authentics",
+    "Items": [
+      { "Name": "Medhu Vada", "Price": "$5.99", "Description": "Deep fried lentil patties" },
+      { "Name": "Utappam / Spice Utappam", "Price": "$7.99", "Description": "Thick pancake (made with lentil and rice flour) stuffed with onion and chilies." },
+      { "Name": "Butter Dosa", "Price": "$6.99", "Description": "" },
+      { "Name": "Channa Batura", "Price": "$8.99", "Description": "" },
+      { "Name": "Dahi Vada", "Price": "$6.99", "Description": "" },
+      { "Name": "Idly", "Price": "$5.99", "Description": "" },
+      { "Name": "Masala Dosa", "Price": "$7.99", "Description": "" },
+      { "Name": "Plain Dosa", "Price": "$6.99", "Description": "" },
+      { "Name": "Set Dosa", "Price": "$7.99", "Description": "" },
+      { "Name": "Spice Utappam", "Price": "$7.99", "Description": "" },
+      { "Name": "Spring Dosa", "Price": "$7.99", "Description": "" },
+      { "Name": "Idly and Medhu Vada Combo", "Price": "$6.99", "Description": "Steamed rice cakes and deep fried lentil patties, served with chutney and lentil soup." }
+    ]
+  },
+  {
+    "Category": "Vegetable Classics",
+    "Items": [
+      { "Name": "Veg Kurma", "Price": "$11.99", "Description": "" },
+      { "Name": "Spinach Dal", "Price": "$11.99", "Description": "Yellow lentils cooked with spinach" },
+      { "Name": "Paneer Tikka Masala", "Price": "$11.99", "Description": "Grilled cottage cheese cubes cooked in a rich creamy sauce" },
+      { "Name": "Paneer Bhurji", "Price": "$11.99", "Description": "" },
+      { "Name": "Palak Paneer", "Price": "$11.99", "Description": "Indian cheese cubes cooked with spinach, fresh herbs and spices" },
+      { "Name": "Navaratan Kurma", "Price": "$11.99", "Description": "Nine different vegetables and dry fruits cooked in chef's special creamy sauce" },
+      { "Name": "Methi Matter Malai", "Price": "$11.99", "Description": "Seasoned fenugreek and peas in a creamy mix of herbs and spices" },
+      { "Name": "Malai Kofta", "Price": "$11.99", "Description": "Soft and creamy homemade vegetable cheese dumplings cooked in a mild sauce" },
+      { "Name": "Kadi Pakora", "Price": "$11.99", "Description": "Deep-fried chickpea flour cubes cooked with yogurt, spices and fresh herbs" },
+      { "Name": "Gutti Vankaya", "Price": "$11.99", "Description": "Baby eggplants cooked in a roasted blend of peanuts, sesame, coconut, onions, ginger and garlic" },
+      { "Name": "Gongoora Vegetable", "Price": "$11.99", "Description": "" },
+      { "Name": "Dal Makhani", "Price": "$11.99", "Description": "Black lentils simmered with freshly ground spices in a creamy sauce" },
+      { "Name": "Channa Palak", "Price": "$11.99", "Description": "" },
+      { "Name": "Butter Paneer", "Price": "$11.99", "Description": "Cottage cheese cubes cooked in tomatoes, crème and mild spices" },
+      { "Name": "Bindi Masala", "Price": "$11.99", "Description": "Crispy fried cut okra cooked with onion, tomatoes and spices" },
+      { "Name": "Baingan Bharta", "Price": "$11.99", "Description": "Oven baked eggplant simmered in a pan with tomatoes, onions, fresh herbs and spices" },
+      { "Name": "Aloo Palak", "Price": "$11.99", "Description": "" },
+      { "Name": "Aloo Channa", "Price": "$11.99", "Description": "" },
+      { "Name": "Aloo Gobi Masala", "Price": "$11.99", "Description": "" },
+      { "Name": "Chana Masala/Aloo", "Price": "$11.99", "Description": "Chickpeas cooked with onion" },
+      { "Name": "Veg Dinner", "Price": "$12.99", "Description": "Veg appetizer and salad, one choice of veg curry, two house curries, raita, pulao rice, naan, papad and dessert." }
+    ]
+  },
+  {
+    "Category": "Chicken & Egg Classics",
+    "Items": [
+      { "Name": "Kodi Pulusu", "Price": "$12.99", "Description": "Andhra traditional chicken curry may have bones." },
+      { "Name": "Kashmiri Murgh Masala", "Price": "$12.99", "Description": "Boneless chicken cooked with nuts, fruits, spices and creamy sauce." },
+      { "Name": "Kadai Chicken", "Price": "$12.99", "Description": "Boneless chicken stir-fried with a special combination of bell peppers, onions, tomatoes and green chillies." },
+      { "Name": "Handi Chicken Curry", "Price": "$12.99", "Description": "" },
+      { "Name": "Gongura Chicken", "Price": "$12.99", "Description": "Boneless chicken cooked in special spices and gonura sauce." },
+      { "Name": "Chicken Vindaloo", "Price": "$12.99", "Description": "Boneless chicken cooked with potato." },
+      { "Name": "Chicken Curry", "Price": "$12.99", "Description": "Boneless chicken pieces cooked in tomatoes, onions, fresh herbs and spices." },
+      { "Name": "Chicken Chettinad", "Price": "$12.99", "Description": "Boneless chicken simmered in black pepper sauce, coconut and mild spices." },
+      { "Name": "Andhra Chicken Pepper Fry", "Price": "$12.99", "Description": "Boneless chicken pan fried with black pepper and cinnamon, garnished with cilantro." },
+      { "Name": "Achari Chicken Curry", "Price": "$12.99", "Description": "" },
+      { "Name": "Chicken Tikka Masala", "Price": "$12.99", "Description": "Tandoor roasted chicken pieces cooked in a rich creamy sauce." },
+      { "Name": "Anda Masala", "Price": "$10.99", "Description": "Boiled egg cooked in tamarind and coconut sauce." },
+      { "Name": "Spinach Chicken", "Price": "$12.99", "Description": "Boneless chicken cooked with spinach and coconut." },
+      { "Name": "Butter Chicken", "Price": "$12.99", "Description": "Boneless chicken tenders cooked in a touch of butter and creamy tomato sauce." }
+    ]
+  },
+  {
+    "Category": "Lamb & Goat Classics",
+    "Items": [
+      { "Name": "Spinach Goat", "Price": "$13.99", "Description": "Goat pieces cooked in spinach and an authentic combination of spices." },
+      { "Name": "Mutton Fry", "Price": "$14.99", "Description": "Goat marinated in Indian spices and herbs pan fried with black pepper and cinnamon, garnished with cilantro." },
+      { "Name": "Lamb Vindaloo (Goan Style)", "Price": "$13.99", "Description": "Boneless lamb cooked with hot sauce, potatoes, spices and fresh herbs." },
+      { "Name": "Lamb Pepper Fry", "Price": "$14.99", "Description": "Boneless lamb pan fried with black pepper and cinnamon, garnished with cilantro." },
+      { "Name": "Lamb Kurma", "Price": "$13.99", "Description": "Lamb cooked with delicious almonds, cashews, saffron and spices." },
+      { "Name": "Lamb Curry", "Price": "$13.99", "Description": "Boneless lamb pieces cooked in tomato." },
+      { "Name": "Keema Mutter", "Price": "$13.99", "Description": "" },
+      { "Name": "Gongura Lamb", "Price": "$13.99", "Description": "Boneless lamb cooked in blended gongura sauce, onions, spices and fresh herbs." },
+      { "Name": "Gongura Goat", "Price": "$13.99", "Description": "Goat cooked in and blended with gongura sauce, onions, spices and fresh herbs." },
+      { "Name": "Goat Kurma", "Price": "$13.99", "Description": "Goat cooked with delicious almonds, cashews, saffron and spices." },
+      { "Name": "Lamb Kadai", "Price": "$13.99", "Description": "Lamb cooked with mild yogurt sauce and onions and tomatoes." },
+      { "Name": "Lamb Rogan Josh", "Price": "$13.99", "Description": "Boneless tender chunks of lamb, delicately cooked in a traditional gravy." },
+      { "Name": "Lamb Chettinad", "Price": "$13.99", "Description": "Lamb simmered in black pepper sauce, coconut and mild spices." },
+      { "Name": "Handi Goat", "Price": "$13.99", "Description": "Goat cooked with ground meat, spices and fresh herbs." }
+    ]
+  },
+  {
+    "Category": "Seafood Classics",
+    "Items": [
+      { "Name": "Goan Shrimp Curry", "Price": "$13.99", "Description": "Shrimp simmered in a mouth watering coconut sauce with fresh herbs and spices." },
+      { "Name": "Andhra Fish Curry", "Price": "$13.99", "Description": "Fish cooked with onion, tomatoes and spices in traditional Andhra style." },
+      { "Name": "Mintt Shrimp Masala", "Price": "$13.99", "Description": "Shrimp cooked in spices and Mintt's special sauce." },
+      { "Name": "Shrimp Curry", "Price": "$13.99", "Description": "" },
+      { "Name": "Shrimp Pepper Fry", "Price": "$14.99", "Description": "Shrimp pan fried with black pepper and cinnamon, garnished with cilantro." },
+      { "Name": "Spinach Shrimp", "Price": "$13.99", "Description": "Shrimp cooked in spinach and an authentic combination of spices." },
+      { "Name": "Tikka Fish Masala", "Price": "$13.99", "Description": "Clay oven baked boneless fish fillets cooked with tomato and creamy sauce." }
+    ]
+  },
+  {
+    "Category": "Indo-Chinese Classics",
+    "Items": [
+      { "Name": "Chicken Fried Rice", "Price": "$12.99", "Description": "Steamed basmati rice stir-fried with chicken, green onions and soya sauce." },
+      { "Name": "Chicken Hakka Noodles", "Price": "$12.99", "Description": "Traditional fried noodles (hakka style) cooked with chicken and soya sauce." },
+      { "Name": "Chili Chicken (Gravy)", "Price": "$12.99", "Description": "Deep-fried battered boneless chicken tossed with onions, green peppers, spicy ginger and garlic." },
+      { "Name": "Chili Paneer (Gravy)", "Price": "$11.99", "Description": "Deep-fried battered Indian cheese cubes tossed with green chili, ginger and garlic." },
+      { "Name": "Egg Fried Rice", "Price": "$11.99", "Description": "Steamed basmati rice stir-fried with egg, vegetables and soya sauce." },
+      { "Name": "Egg Hakka Noodles", "Price": "$11.99", "Description": "Traditional fried noodles (hakka style) cooked with chicken and soya sauce." },
+      { "Name": "Gobi Manchurian (Gravy)", "Price": "$11.99", "Description": "Deep-fried battered cauliflower florets cooked in a spicy soya sauce." },
+      { "Name": "Mintt Special Chicken Hakka Noodles", "Price": "$12.99", "Description": "Noodles with special Mintt chicken." },
+      { "Name": "Mintt Special Paneer Fried Rice", "Price": "$12.99", "Description": "Traditional fried noodles (hakka style) cooked with chicken and soya sauce." },
+      { "Name": "Veg Hakka Noodles", "Price": "$11.99", "Description": "Traditional fried noodles (hakka style) cooked with vegetables and soya sauce." },
+      { "Name": "Vegetable Manchurian (Gravy)", "Price": "$11.99", "Description": "Deep-fried mixed vegetable dumplings cooked in a soya sauce with a hint of cilantro." },
+      { "Name": "Vegetable Fried Rice", "Price": "$10.99", "Description": "Steamed basmati rice stir-fried with assorted vegetables and soya sauce." }
+    ]
+  },
+  {
+    "Category": "Hot Breads, Roti and Naans",
+    "Items": [
+      { "Name": "Onion Naan", "Price": "$2.99", "Description": "Leavened homemade bread baked in a clay oven with onion and butter." },
+      { "Name": "Butter Naan", "Price": "$2.99", "Description": "Leavened homemade bread baked in a clay oven with butter." },
+      { "Name": "Aloo Paratha", "Price": "$2.99", "Description": "Whole wheat bread stuffed with potatoes and fresh herbs, baked in clay oven." },
+      { "Name": "Chili Naan", "Price": "$2.99", "Description": "" },
+      { "Name": "Garlic Naan", "Price": "$2.99", "Description": "Leavened homemade bread baked in a clay oven with garlic, cilantro and butter." },
+      { "Name": "Naan", "Price": "$2.49", "Description": "Leavened homemade bread baked in a clay oven." },
+      { "Name": "Paneer Kulcha", "Price": "$3.99", "Description": "" },
+      { "Name": "Peshawari Naan", "Price": "$3.99", "Description": "Leavened homemade bread baked in a clay oven with dry fruits and butter." },
+      { "Name": "Roti", "Price": "$2.99", "Description": "Unleavened bread made with whole wheat flour, baked in a clay oven." },
+      { "Name": "Sesame Naan", "Price": "$2.99", "Description": "Leavened homemade bread baked in a clay oven with sesame, cilantro and butter." },
+      { "Name": "Laccha Paratha", "Price": "$2.99", "Description": "Whole wheat bread pan-fried on a Tava." }
+    ]
+  },
+  {
+    "Category": "Biryanis and Exotic Rice",
+    "Items": [
+      { "Name": "Lamb & Goat Biryani", "Price": "$14.99", "Description": "Basmati rice cooked with goat with bone and Indian herbs, garnished with cilantro and a lime wedge." },
+      { "Name": "Egg Biryani", "Price": "$12.99", "Description": "Basmati rice cooked with boiled egg and fresh aromatic herbs." },
+      { "Name": "Shrimp Biryani", "Price": "$14.99", "Description": "Basmati rice cooked with shrimp." },
+      { "Name": "Chicken Biryani", "Price": "$12.99", "Description": "Basmati rice cooked with chicken with bone." },
+      { "Name": "Mintt Special Chicken Biryani", "Price": "$12.99", "Description": "Long grain basmati rice cooked in Mintt special ingredients, fresh herbs and spices, cooked with boneless chicken." },
+      { "Name": "Mintt Special Goat Biryani", "Price": "$14.99", "Description": "Long grain basmati rice cooked in Mintt special ingredients, fresh herbs and spices, cooked with goat (with bone)." },
+      { "Name": "Mintt Special Gobi Biryani", "Price": "$11.99", "Description": "Long grain basmati rice cooked in Mintt special ingredients, fresh herbs and spices, cooked with special Cauliflower Curry." },
+      { "Name": "Mintt Special Paneer Biryani", "Price": "$12.99", "Description": "Long grain basmati rice cooked in Mintt special ingredients, fresh herbs and spices, cooked with paneer (cottage cheese)." },
+      { "Name": "Vegetable Biryani", "Price": "$11.99", "Description": "Basmati rice cooked with select vegetables and fresh aromatic herbs." }
+    ]
+  },
+  {
+    "Category": "Desserts",
+    "Items": [
+      { "Name": "Almond Kulfi", "Price": "$2.99", "Description": "" },
+      { "Name": "Gulab Jamun W/ Ice Cream", "Price": "$4.99", "Description": "Stuffed golden brown fried dumplings steeped in sugar syrup served along with Vanilla Ice Cream." },
+      { "Name": "Ice Cream", "Price": "$3.99", "Description": "" },
+      { "Name": "Mango Kulfi", "Price": "$2.99", "Description": "" },
+      { "Name": "Pista Kulfi", "Price": "$3.99", "Description": "Rich, creamy pistachio flavored ice cream." },
+      { "Name": "Rasgulla", "Price": "$2.99", "Description": "" },
+      { "Name": "Rasmalai", "Price": "$3.99", "Description": "" },
+      { "Name": "Gulab Jamun", "Price": "$3.99", "Description": "Stuffed golden brown fried dumplings steeped in sugar syrup." }
+    ]
+  },
+  {
+    "Category": "Cakes",
+    "Items": [
+      { "Name": "1/4 Sheet Cake", "Price": "$30.00", "Description": "" },
+      { "Name": "1/2 Sheet Cake", "Price": "$60.00", "Description": "" },
+      { "Name": "Full Sheet Cake", "Price": "$120.00", "Description": "" },
+      { "Name": "2 LB Round Cake", "Price": "$20.00", "Description": "" },
+      { "Name": "Indian Pastry Cake (Eggless)", "Price": "$2.99", "Description": "" }
+    ]
+  },
+  {
+    "Category": "Drinks",
+    "Items": [
+      { "Name": "Indian Tea (Chai)", "Price": "$2.99", "Description": "" },
+      { "Name": "Black Tea", "Price": "$2.99", "Description": "" },
+      { "Name": "Green Tea", "Price": "$2.99", "Description": "" },
+      { "Name": "Iced Tea", "Price": "$1.99", "Description": "" },
+      { "Name": "Madras Coffee", "Price": "$2.99", "Description": "" },
+      { "Name": "Masala Chai", "Price": "$2.99", "Description": "" },
+      { "Name": "Rose Lassi", "Price": "$2.99", "Description": "" },
+      { "Name": "Soda", "Price": "$1.99", "Description": "" },
+      { "Name": "Sweet Lassi", "Price": "$2.99", "Description": "" },
+      { "Name": "Salt Lassi", "Price": "$2.99", "Description": "" },
+      { "Name": "Mango Lassi", "Price": "$2.99", "Description": "Mango flavored yogurt beverage." }
+    ]
+  }
+]

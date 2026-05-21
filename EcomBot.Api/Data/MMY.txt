@@ -1,0 +1,130 @@
+[
+    {
+        "PartNo": "FW06075 GTY",
+        "PartDesc": " Windshield    (Solar)(Acoustic Interlayer)(LDWS)(Pre-Collision Braking)(Adaptive Cruise Control)(Wide Angle Mono Camera)(HWP)",
+        "ItemUidNo": 479782,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FW06076 GTY",
+        "PartDesc": " Windshield    (Solar)(Acoustic Interlayer)(LDWS)(Pre-Collision Braking)(Adaptive Cruise Control)(Wide Angle Mono Camera)(HWP)(Rain Sensor)",
+        "ItemUidNo": 479783,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FV27631 GTN",
+        "PartDesc": " Vent FRONT  LEFT (Solar)",
+        "ItemUidNo": 462213,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FV27630 GTN",
+        "PartDesc": " Vent FRONT  RIGHT (Solar)",
+        "ItemUidNo": 462212,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FQ27637 YPY",
+        "PartDesc": " Quarter   LEFT (Encap) (Solar)",
+        "ItemUidNo": 462049,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FQ27637 GTY",
+        "PartDesc": " Quarter   LEFT (Encap) (Solar)",
+        "ItemUidNo": 462048,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FQ27636 GTY",
+        "PartDesc": " Quarter   RIGHT (Encap) (Solar)",
+        "ItemUidNo": 462046,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FQ27636 YPY",
+        "PartDesc": " Quarter   RIGHT (Encap) (Solar)",
+        "ItemUidNo": 462047,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27635 YPY",
+        "PartDesc": " Door REAR  LEFT (Solar)",
+        "ItemUidNo": 461762,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27632 GTY",
+        "PartDesc": " Door FRONT  RIGHT (Solar)(Acoustic Interlayer)(Laminated)",
+        "ItemUidNo": 461757,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27634 GTY",
+        "PartDesc": " Door REAR  RIGHT (Solar)",
+        "ItemUidNo": 461759,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27634 YPY",
+        "PartDesc": " Door REAR  RIGHT (Solar)",
+        "ItemUidNo": 461760,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27635 GTY",
+        "PartDesc": " Door REAR  LEFT (Solar)",
+        "ItemUidNo": 461761,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FD27633 GTY",
+        "PartDesc": " Door FRONT  LEFT (Solar)(Acoustic Interlayer)(Laminated)",
+        "ItemUidNo": 461758,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FB27638 YPN",
+        "PartDesc": " Back Window    (Ant) (Heated) (1Holes) (Solar)",
+        "ItemUidNo": 461448,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    },
+    {
+        "PartNo": "FB27638 GTN",
+        "PartDesc": " Back Window    (Ant) (Heated) (1Holes) (Solar)",
+        "ItemUidNo": 461447,
+        "PartType": "A",
+        "FavTypeCd": null,
+        "UserId": null
+    }
+]
