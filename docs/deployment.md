@@ -55,6 +55,6 @@ az functionapp config appsettings set --name $FUNCTION_APP --resource-group $RES
 ## Local Development
 To test locally, ensure your `local.settings.json` matches these keys and that you are running **Azurite** for local table storage.
 
-az functionapp deployment source config-zip --resource-group rg-ecombot-prod --name func-ecombot-api --src "/home/tejasvi/ecombot-api-Release.zip"
+az functionapp deployment source config-zip --resource-group rg-ecombot-prod --name func-ecombot-api --src "/home/ecombot-api-Release.zip"
 
-https://func-ecombot-api.azurewebsites.net/api/setup/webhook?url=https://func-ecombot-api.azurewebsites.net/api/TelegramWebhook
+
